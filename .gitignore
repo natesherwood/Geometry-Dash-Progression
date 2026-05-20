@@ -1,8 +1,15 @@
-# env / secrets
+# env / secrets — catch every variant; only the template is whitelisted.
 .env
-.env.local
+.env.*
+*.env
+!.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+secrets/
+**/credentials.json
+**/service-account*.json
 
 # python
 __pycache__/
