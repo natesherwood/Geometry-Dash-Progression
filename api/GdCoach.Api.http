@@ -1,0 +1,6 @@
+@GdCoach.Api_HostAddress = http://localhost:5189
+
+GET {{GdCoach.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

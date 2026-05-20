@@ -1,0 +1,33 @@
+# env / secrets
+.env
+.env.local
+*.pem
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# dotnet
+bin/
+obj/
+*.user
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# research scratch — checked in only intentionally
+_research/aredl_levels_sample.json
+_research/GDDPIntegration/
+_research/gddp-mod-database/
