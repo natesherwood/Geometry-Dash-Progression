@@ -13,6 +13,6 @@ FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 COPY --from=build /app/publish .
 
-ENV ASPNETCORE_URLS=http://+:5189
+# Honor $PORT when the host provides one (Railway/Render/Fly), otherwise 5189.
 EXPOSE 5189
-ENTRYPOINT ["dotnet", "GdCoach.Api.dll"]
+CMD ["sh", "-c", "ASPNETCORE_URLS=http://+:${PORT:-5189} dotnet GdCoach.Api.dll"]
